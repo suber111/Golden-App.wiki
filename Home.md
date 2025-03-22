@@ -1,7 +1,7 @@
 Welcome to the Golden-App wiki!
 How to use?
 
-STEP 1: DOWNLOAD FROM https://goldenpianotutorials.framer.website/.exeapp or .
+STEP 1: DOWNLOAD FROM https://goldenpianotutorials.framer.website/.exeapp or from https://github.com/suber111/Golden-App/releases .
 
 STEP 2: GO TO FILE EXPLORER, DOWNLOADED. DOWNLOADED FILE IS NAMED 2jBDnEyzwUZkh1EIs1M9OiP8RMg.
 
